@@ -8,7 +8,7 @@
 * Analyze Journal contribution data from Sciamgo Journal & Country Rank for Energy Engineering and Power Technology.  
       
 
-### =Datasets used:
+### Datasets used:
 1) Energy data which is a list of indicators of energy supply and renewable electricity production from the United Nations for the year 2013.  
 2) GDP data which is a csv containing countries' GDP from 1960 to 2015 from World Bank.  
 3) Sciamgo Journal and Country Rank data for Energy Engineering and Power Technology which ranks countries based on their journal contributions in the aforementioned area.  
